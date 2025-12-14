@@ -1,0 +1,6 @@
+{
+  "productos": [
+    { "id": 1, "nombre": "Teclado", "precio": 80 },
+    { "id": 2, "nombre": "Mouse", "precio": 35 }
+  ]
+}
